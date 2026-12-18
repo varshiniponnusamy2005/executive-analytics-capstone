@@ -16,7 +16,7 @@ Project Deliverables
 
 Video Presentation
 
-"Watch Executive Analytics Capstone Video" (PASTE_YOUR_GOOGLE_DRIVE_VIDEO_LINK_HERE)
+"Watch Executive Analytics Capstone Video" (https://drive.google.com/file/d/1ePqbJmb1P1p8N2NKP63Pq58cigy4PrWD/view?usp=sharing)
 
 Tools Used
 
